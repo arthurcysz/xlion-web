@@ -5,7 +5,7 @@
   <url><loc>https://x-lion.com.cn/about.html</loc>
     <lastmod>2026-07-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://x-lion.com.cn/products.html</loc>
-    <lastmod>2026-07-06</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+    <lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://x-lion.com.cn/technology.html</loc>
     <lastmod>2026-07-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://x-lion.com.cn/certifications.html</loc>
@@ -25,4 +25,6 @@
     <lastmod>2026-07-06</lastmod>
     <priority>0.3</priority>
   </url>
+  <url><loc>https://x-lion.com.cn/v30.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://x-lion.com.cn/w20.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

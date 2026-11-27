@@ -2,6 +2,12 @@
 
 /* Featured products (real specs from catalog) */
 const products = [
+  {brand:"Tergeo", cat:"vacuum", img:"assets/v30.jpg", tag_en:"New", tag_zh:"新品", url:"v30.html",
+   en:"V30 Cordless Vacuum Cleaner", zh:"V30 无线吸尘器",
+   specs:["Up to 70 min*","Dual HEPA","LED display","Anti-tangle"],
+   specs_zh:["最长 70 分钟*","双 HEPA","LED 显示","防缠绕"],
+   d_en:"Long-lasting cordless cleaning with dual HEPA filtration, an anti-tangle brush and LED headlights. *ECO mode with crevice tool at room temperature.",
+   d_zh:"长续航无线清洁，双 HEPA 过滤、防缠绕滚刷与 LED 照明。*室温下使用缝隙吸头，以 ECO 模式测试，续航最长 70 分钟。"},
   {brand:"Tergeo", cat:"vacuum", img:"assets/v40.jpg", tag_en:"Best Seller", tag_zh:"热销", url:"v40.html",
    en:"V40 Cordless Vacuum Cleaner", zh:"V40 无线吸尘器",
    specs:["28 Kpa","400 W","60 min","HEPA H11","2.9 kg"],
@@ -16,7 +22,13 @@ const products = [
    en:"W10 Cordless Floor Washer", zh:"W10 无线洗地机",
    specs:["Vacuum + Mop","16 Kpa","180° recline","50 min","3.5 kg"],
    d_en:"Smart wet & dry 2-in-1 — washes and vacuums at once, lies flat for under-furniture.",
-   d_zh:"智能干湿二合一，边洗边吸，180° 平躺清洁家具底部。"}
+   d_zh:"智能干湿二合一，边洗边吸，180° 平躺清洁家具底部。"},
+  {brand:"Tergeo", cat:"washer", img:"assets/w20.jpg", tag_en:"New · 2-in-1", tag_zh:"新品 · 二合一", url:"w20.html",
+   en:"W20 Cordless Floor Washer", zh:"W20 无线洗地机",
+   specs:["Vacuum + Mop","180° lay-flat","3-sided edge","60°C drying"],
+   specs_zh:["洗吸一体","180° 平躺","三面贴边","60°C 烘干"],
+   d_en:"Vacuum and mop hard floors in one pass, with three-sided edge cleaning and self-cleaning with hot-air drying.",
+   d_zh:"硬质地面洗吸一体，三面贴边清洁，支持自清洁与热风烘干。"}
 ];
 
 /* product categories (for filtering on products.html) */
@@ -55,14 +67,15 @@ function renderProducts(lang){
     const name=lang==='zh'?p.zh:p.en;
     const desc=lang==='zh'?p.d_zh:p.d_en;
     const thumb=`<div class="thumb${p.photo?' thumb-photo':''}">${tag?`<span class="tag">${tag}</span>`:''}<img src="${p.img}" alt="${name}" loading="lazy"></div>`;
-    const links=`<div class="card-links">${p.url?`<a class="lk" href="${p.url}">${t.details} →</a>`:''}<a class="lk lk-quote" href="contact.html">${t.quote}</a></div>`;
+    const model=p.url?p.url.replace('.html','').toUpperCase():'';
+    const links=`<div class="card-links">${p.url?`<a class="lk" href="${p.url}">${t.details} →</a>`:''}<a class="lk lk-quote" href="contact.html?type=quote&model=${encodeURIComponent(model)}#inquiry">${t.quote}</a></div>`;
     const title=p.url?`<a href="${p.url}"><h3>${name}</h3></a>`:`<h3>${name}</h3>`;
     return `<div class="card">
       ${p.url?`<a href="${p.url}" aria-label="${name}">${thumb}</a>`:thumb}
       <div class="body">
         <span class="brandlab">${p.brand}</span>
         ${title}
-        <div class="specs">${p.specs.map(s=>`<span>${s}</span>`).join('')}</div>
+        <div class="specs">${(lang==='zh'&&p.specs_zh?p.specs_zh:p.specs).map(s=>`<span>${s}</span>`).join('')}</div>
         <p class="desc">${desc}</p>
         ${links}
       </div>
