@@ -57,14 +57,14 @@ nav.menu a.active::after{width:100%}
 .burger span{width:24px;height:2.5px;background:var(--ink);border-radius:2px}
 
 /* page banner */
-.page-banner{background:linear-gradient(115deg,#fdf2f1 0%,#fff 55%,#f5f7fa 100%);border-bottom:1px solid var(--line)}
+.page-banner{background:linear-gradient(115deg,#fff 0%,#fff 55%,#f5f7fa 100%);border-bottom:1px solid var(--line)}
 .page-banner .wrap{padding:54px 24px}
 .page-banner h1{font-size:clamp(30px,4.4vw,46px);font-weight:850;letter-spacing:-.02em;margin:6px 0 10px}
 .page-banner p{color:var(--gray);font-size:18px;max-width:680px}
 .page-banner p.lab-promise{color:var(--red);font-weight:700;font-size:clamp(18px,2vw,22px);max-width:780px;margin-top:16px}
 
 /* hero */
-.hero{background:linear-gradient(115deg,#fdf2f1 0%,#fff 46%,#f5f7fa 100%);overflow:hidden}
+.hero{background:linear-gradient(115deg,#fff 0%,#fff 46%,#f5f7fa 100%);overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:66px 24px}
 .hero h1{font-size:clamp(34px,5vw,56px);line-height:1.06;font-weight:850;letter-spacing:-.03em}
 .hero h1 .hl{color:var(--red)}
